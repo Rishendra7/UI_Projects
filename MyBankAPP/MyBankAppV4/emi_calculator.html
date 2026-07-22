@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMI Calculator</title>
+</head>
+
+<body>
+
+    <header>
+
+        <h1 align="center">
+            <font color="red">Rishendra</font>
+            <font color="blue"> Bank</font>
+        </h1>
+
+        <nav>
+            <font size="4">
+                <a href="index.html">Home</a> |
+                <a href="loans.html">Loans</a> |
+                <a href="branches.html">Branches</a> |
+                <a href="customer_registration.html">Customer Registration</a> |
+                <a href="login.html">Login</a> |
+                <a href="loan_eligibility.html">Loan Eligibility</a> |
+                <a href="emi_calculator.html">EMI Calculator</a> |
+                <a href="open_account.html">Open Account</a> |
+                <a href="credit_card.html">Credit Card</a> |
+                <a href="profile_update.html">Profile Update</a> |
+                <a href="branch_feedback.html">Feedback</a>
+            </font>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <main>
+
+        <form action="emi_calculator.url" method="post">
+
+            <table border="1" align="center" cellpadding="10px">
+
+                <caption><strong>EMI Calculator</strong></caption>
+
+                <tr>
+                    <td><label for="loanAmount1">Loan Amount</label></td>
+                    <td><input type="number" id="loanAmount1" name="loanAmount"></td>
+                </tr>
+
+                <tr>
+                    <td><label for="interestRate1">Interest Rate (%)</label></td>
+                    <td><input type="number" id="interestRate1" name="interestRate"></td>
+                </tr>
+
+                <tr>
+                    <td><label for="loanTenure1">Loan Tenure</label></td>
+                    <td><input type="number" id="loanTenure1" name="loanTenure"></td>
+                </tr>
+
+                <tr>
+                    <td><label for="tenureType1">Tenure Type</label></td>
+                    <td>
+                        <select id="tenureType1" name="tenureType">
+                            <option>Months</option>
+                            <option>Years</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="emiStartDate1">EMI Start Date</label></td>
+                    <td><input type="date" id="emiStartDate1" name="emiStartDate"></td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Calculate" id="calculate1" name="calculate">
+                        <input type="reset" value="Reset" id="reset1" name="reset">
+                    </td>
+                </tr>
+
+            </table>
+
+        </form>
+
+    </main>
+
+    <br><br><br><br><br><br><br>
+
+    <hr>
+
+    <footer align="center" style="color:green;">
+        <h2>Copyright@ 2023 Rishendra Bank. All rights reserved.</h2>
+    </footer>
+
+</body>
+
+</html>
